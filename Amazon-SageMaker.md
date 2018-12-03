@@ -3,3 +3,6 @@
 # AWSアカウントおよび管理ユーザーの作成
 
 # S3バケットの作成
+![バケットの作成](img/sagemaker/001.jpg)
+
+# Amazon SageMaker ノートブックインスタンスの作成
